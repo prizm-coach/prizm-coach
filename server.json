@@ -4,7 +4,7 @@
   "title": "Prizm Coach",
   "description": "Endurance coaching with your training calendar, activity analysis, and performance data.",
   "websiteUrl": "https://prizm-coach.com",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "remotes": [
     {
       "type": "streamable-http",
@@ -21,7 +21,7 @@
     }
   ],
   "repository": {
-    "url": "https://github.com/fcarpentey75012/prizm-coach",
+    "url": "https://github.com/prizm-coach/prizm-coach",
     "source": "github",
     "id": "1487061411"
   }

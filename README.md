@@ -7,7 +7,16 @@
 
 # Prizm Coach MCP
 
-Prizm Coach connects an AI assistant to your endurance training calendar, activity history, and performance data for running, cycling, swimming, and triathlon.
+Prizm Coach brings your running, cycling, swimming, and triathlon training into your AI assistant.
+
+- **Find your activities.** Bring together workouts from connected services such as Garmin, Strava, and Wahoo. Ask whether a missing workout has synced.
+- **Analyze your training.** Compare completed workouts with your plan and review intervals, zones, and weekly progress.
+- **Build a training cycle.** Give Prizm your goals and availability to draft a new cycle, or review a proposed adjustment to your current week.
+- **Send a workout to your device.** Ask for a structured workout in chat. After you confirm, Prizm can add it to your calendar and send it to a compatible Garmin watch or Wahoo bike computer. Ask whether delivery succeeded.
+- **Prepare for race day.** Review your season goals, key sessions, and race or fueling plans when available.
+- **Chat in your language.** Choose the coaching tone and level of detail you prefer.
+
+Try asking “Review my last ride and suggest a Thursday workout. Show it to me before sending it to my Garmin.”
 
 [Official website](https://prizm-coach.com) · [Connect an assistant](https://prizm-coach.com/connections#assistant) · [Help](https://prizm-coach.com/help)
 
