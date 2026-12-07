@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.prizm-coach/prizm-coach",
+  "title": "Prizm Coach",
+  "description": "Endurance coaching with your training calendar, activity analysis, and performance data.",
+  "websiteUrl": "https://prizm-coach.com",
+  "version": "1.0.2",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.prizm-coach.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://prizm-coach.com/assets/brand/identity/logo-icone-48px@3x.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "144x144"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/fcarpentey75012/prizm-coach",
+    "source": "github",
+    "id": "1487061411"
+  }
+}
