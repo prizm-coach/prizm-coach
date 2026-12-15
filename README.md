@@ -5,9 +5,9 @@
   </picture>
 </a>
 
-# Prizm Coach MCP
+# Prizm-Coach MCP
 
-Prizm Coach brings your running, cycling, swimming, and triathlon training into your AI assistant.
+Prizm-Coach brings your running, cycling, swimming, and triathlon training into your AI assistant.
 
 - **Find your activities.** Bring together workouts from connected services such as Garmin, Strava, and Wahoo. Ask whether a missing workout has synced.
 - **Analyze your training.** Compare completed workouts with your plan and review intervals, zones, and weekly progress.
@@ -20,10 +20,10 @@ Try asking “Review my last ride and suggest a Thursday workout. Show it to me 
 
 [Official website](https://prizm-coach.com) · [Connect an assistant](https://prizm-coach.com/connections#assistant) · [Help](https://prizm-coach.com/help)
 
-## Connect Prizm Coach
+## Connect Prizm-Coach
 
 1. Open a client that supports remote MCP over Streamable HTTP and OAuth.
-2. Add a custom MCP server named **Prizm Coach** using `https://mcp.prizm-coach.com/mcp`.
+2. Add a custom MCP server named **Prizm-Coach** using `https://mcp.prizm-coach.com/mcp`.
 3. Follow the client's sign-in flow and authorize access with your Prizm account.
 
 Try “What was my last cycling session?” or “What do I have on my training calendar this week?”
@@ -36,6 +36,6 @@ Try “What was my last cycling session?” or “What do I have on my training 
 
 ## Connexion en français
 
-Dans un client compatible MCP distant avec OAuth, ajoutez **Prizm Coach** avec l’adresse `https://mcp.prizm-coach.com/mcp`, puis connectez votre compte Prizm. Vous pouvez ensuite demander à votre assistant « Quelle est ma dernière sortie à vélo ? » ou « Qu’est-ce que j’ai au programme cette semaine ? »
+Dans un client compatible MCP distant avec OAuth, ajoutez **Prizm-Coach** avec l’adresse `https://mcp.prizm-coach.com/mcp`, puis connectez votre compte Prizm. Vous pouvez ensuite demander à votre assistant « Quelle est ma dernière sortie à vélo ? » ou « Qu’est-ce que j’ai au programme cette semaine ? »
 
 [Guide de connexion](https://prizm-coach.com/connections?lang=fr#assistant) · [Aide](https://prizm-coach.com/help?lang=fr)
